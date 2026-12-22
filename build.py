@@ -63,6 +63,58 @@ ARTICULOS = {
 <tr><td>Colgador de puerta</td><td>Detrás de la puerta</td><td>El grosor de la puerta y que cierre bien</td></tr></table>
 <p>Elige materiales que aguanten la humedad: plástico o acero inoxidable.</p>""",
 ["estantería ducha sin taladro", "mueble sobre inodoro"]),
+"salon-pequeno": ("Salón pequeño: muebles que guardan cosas",
+"Mesa, sofá y pared: cómo ganar almacenaje sin llenar la sala.", """
+<p>En un salón pequeño, cada mueble nuevo debería sustituir a otro o hacer dos funciones.</p>
+<h2>Antes de comprar</h2>
+<p>Marca en el suelo con cinta de pintor el contorno del mueble. Comprueba que puedes pasar y abrir puertas y cajones.</p>
+<h2>Opciones</h2>
+<ul><li><b>Mesa de centro con hueco:</b> para mandos, mantas o revistas. Si es elevable, sirve también para comer.</li>
+<li><b>Puf arcón:</b> asiento extra y almacenaje en uno.</li>
+<li><b>Mueble de TV suspendido:</b> deja el suelo a la vista, pero exige una pared que aguante el peso.</li>
+<li><b>Estanterías altas:</b> aprovechan la pared. Ánclalas siempre para que no vuelquen.</li></ul>""",
+["mesa de centro elevable con almacenaje", "puf arcón almacenaje"]),
+"ropa-de-temporada": ("Guardar la ropa de temporada sin estropearla",
+"Limpiar, secar, proteger y etiquetar.", """
+<p>El cambio de armario sale mal cuando la ropa se guarda sucia o con humedad.</p>
+<h2>Pasos</h2>
+<ol><li>Lava todo antes de guardarlo: las manchas se fijan y atraen insectos.</li>
+<li>Espera a que esté completamente seco.</li>
+<li>Dobla los jerséis de punto en lugar de colgarlos.</li>
+<li>Haz una caja por persona o por tipo de prenda y anota el contenido.</li></ol>
+<h2>Dónde guardarlo</h2>
+<p>Sirven el altillo y el hueco bajo la cama. Evita paredes con humedad y sitios pegados a fuentes de calor. Para lana y prendas delicadas es preferible una funda transpirable a una bolsa de vacío.</p>""",
+["cajas de tela para ropa con tapa", "fundas transpirables para ropa"]),
+"limpieza-escobas-aspiradora": ("Dónde guardar la escoba, la fregona y la aspiradora",
+"Los trastos largos caben mejor en vertical.", """
+<p>Junta los útiles de limpieza en un solo punto y elimina los repetidos.</p>
+<h2>Huecos que suelen servir</h2>
+<ul><li>El lateral de la nevera o de un armario.</li><li>El interior de la puerta de una despensa.</li><li>La pared del lavadero.</li></ul>
+<h2>Qué usar</h2>
+<p>Un soporte de pared para mangos levanta escobas y fregonas del suelo. En huecos muy estrechos puede encajar un carrito extraíble para botellas: mide el ancho arriba y abajo, porque el rodapié resta espacio.</p>
+<p>Guarda la fregona seca, los productos fuera del alcance de niños y mascotas, y antes de taladrar asegúrate de que no pasan cables ni tuberías.</p>""",
+["soporte pared escobas y fregonas", "carrito estrecho extraible"]),
+"rincon-de-trabajo": ("Montar un rincón de trabajo en poco espacio",
+"Escritorio plegable o fijo, luz y cables.", """
+<p>Decide primero cuántas horas vas a trabajar ahí. Para una jornada diaria, una buena silla y la pantalla a la altura de los ojos importan más que ahorrar unos centímetros.</p>
+<h2>Elegir la mesa</h2>
+<table><tr><th>Tipo</th><th>Va bien para</th><th>Inconveniente</th></tr>
+<tr><td>Abatible de pared</td><td>Uso ocasional</td><td>Hay que despejarla para plegarla</td></tr>
+<tr><td>Estrecha fija</td><td>Uso diario con portátil</td><td>Ocupa suelo siempre</td></tr>
+<tr><td>En esquina</td><td>Monitor y papeles</td><td>Pide dos paredes libres</td></tr></table>
+<h2>Cables y luz</h2>
+<p>Una bandeja bajo el tablero recoge la regleta. Coloca la mesa de lado respecto a la ventana para reducir reflejos.</p>""",
+["escritorio abatible de pared", "bandeja organizador cables escritorio"]),
+"tender-ropa-piso-pequeno": ("Tender la ropa en un piso pequeño",
+"Tendederos plegables, de pared y de techo.", """
+<p>El reto no es solo el sitio, también la humedad.</p>
+<h2>Sistemas</h2>
+<ul><li><b>Vertical:</b> mucha capacidad en poco suelo.</li>
+<li><b>De pared extensible:</b> se recoge cuando no se usa.</li>
+<li><b>De techo con poleas:</b> aprovecha la altura. Fíjalo solo a un techo que soporte la ropa mojada.</li></ul>
+<h2>Evitar humedades</h2>
+<p>Centrifuga bien, separa las prendas y ventila. Si tiendes dentro a menudo, un deshumidificador ayuda. No pongas ropa sobre estufas ni radiadores eléctricos.</p>""",
+["tendedero vertical plegable", "tendedero de pared extensible"]),
 }
 
 CSS = """body{font:18px/1.65 system-ui,sans-serif;color:#222;background:#faf8f5;max-width:42rem;margin:0 auto;padding:1.2rem}
