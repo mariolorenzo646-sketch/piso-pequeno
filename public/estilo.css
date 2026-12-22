@@ -1,0 +1,5 @@
+body{font:18px/1.65 system-ui,sans-serif;color:#222;background:#faf8f5;max-width:42rem;margin:0 auto;padding:1.2rem}
+a{color:#0b6b58}header a{font-weight:700;font-size:1.3rem;text-decoration:none}h1{line-height:1.2}
+table{border-collapse:collapse;width:100%;font-size:.9rem}td,th{border:1px solid #ddd;padding:.45rem;text-align:left;vertical-align:top}
+.card{display:block;background:#fff;border:1px solid #e6e1da;border-radius:10px;padding:1rem;margin:.8rem 0;text-decoration:none;color:inherit}
+.aviso{font-size:.85rem;background:#fff4d6;padding:.6rem .8rem;border-radius:8px}footer{margin-top:3rem;font-size:.85rem;color:#666}
